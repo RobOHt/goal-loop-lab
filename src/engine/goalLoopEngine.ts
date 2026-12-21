@@ -67,7 +67,7 @@ export const SCENARIOS: ScenarioMeta[] = [
     id: 'loop-daily-recall',
     mode: '/loop',
     title: 'Daily Package & Care-Plan Recall Heartbeat',
-    shortLabel: 'Daily Recall /loop',
+    shortLabel: 'Daily Recall',
     defaultPrompt:
       '/loop Every day at 9:00 AM find patients who purchased 100 Units Botox Package or Semaglutide 24-wk and are 10+ days overdue without a follow-up, deduped per cycle, cap spend at $5',
     defaultBudgetCents: 500,
