@@ -338,9 +338,9 @@ export function LiveAuditTab() {
                       }`}
                     >
                       {availability.isInfiniteSpinner
-                        ? 'Infinite Spinner Loop'
+                        ? '0-Min Dead-End'
                         : availability.warningBanner
-                          ? 'Terminated Safely'
+                          ? 'Blocked Safely'
                           : availability.openSlotsCount > 0
                             ? `${availability.openSlotsCount} Open Slots`
                             : 'Idle'}
@@ -379,7 +379,10 @@ export function LiveAuditTab() {
                       }}
                     >
                       <span className="spinner" aria-hidden="true" />
-                      <span>Finding open times... (never terminates in observed live demo)</span>
+                      <span>
+                        Finding open times... (observed transiently on Dec 20 before settling on all
+                        days Closed through Feb 2027)
+                      </span>
                     </div>
                   )}
 
